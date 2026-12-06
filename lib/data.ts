@@ -1,3 +1,4 @@
+import { asset } from "./asset";
 export type ProductImage = {
   src: string;
   alt: string;
@@ -374,27 +375,27 @@ export const products: Product[] = [
     tagline: "Cellular Repair Concentrate",
     description:
       "A high-potency cellular elixir fusing 12% pharmaceutical-grade niacinamide with high-altitude Alpine edelweiss stem cells and wild Centella madecassoside to reverse epigenetic oxidative damage and visibly restore the epidermal barrier in 14 days.",
-    image: "/images/home_aurel_skincare_english-3.jpg",
+    image: asset("/images/home_aurel_skincare_english-3.jpg"),
     imageAlt:
       "AUREL Élixir Botanique N°04 amber dropper bottle on ivory linen, a golden drop falling from the glass pipette.",
     gallery: [
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-1.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-1.jpg"),
         alt: "Élixir Botanique N°04 frosted amber flacon standing on wet slate among alpine moss, droplets on the glass.",
         label: "01 Flacon",
       },
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-2.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-2.jpg"),
         alt: "Élixir Botanique N°04 bottle on a travertine plinth with a soft fern shadow across the wall.",
         label: "02 Studio",
       },
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-4.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-4.jpg"),
         alt: "Close-up of a golden serum drop on a fingertip beside the AUREL N°04 flacon resting on moss.",
         label: "03 Ritual",
       },
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-8.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-8.jpg"),
         alt: "Élixir Botanique N°04 amber bottle on sunlit limestone, label reading Cellular Repair Concentrate.",
         label: "04 Limestone",
       },
@@ -576,27 +577,27 @@ export const products: Product[] = [
     tagline: "Multi-Ceramide Barrier Cream",
     description:
       "An intensive restorative cream with botanical bakuchiol and plant phytoceramides that rebuilds the lipid matrix overnight. Its velvet emulsion seals cellular actives while restoring elasticity, density and comfort to depleted skin.",
-    image: "/images/home_aurel_skincare_english-2.jpg",
+    image: asset("/images/home_aurel_skincare_english-2.jpg"),
     imageAlt:
       "AUREL Crème Régénératrice Suprême alabaster jar on a travertine block framed by olive branches.",
     gallery: [
       {
-        src: "/images/home_aurel_skincare_english-2.jpg",
+        src: asset("/images/home_aurel_skincare_english-2.jpg"),
         alt: "AUREL Crème Régénératrice Suprême ivory jar on travertine with olive branches and white buds.",
         label: "01 Jar",
       },
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-9.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-9.jpg"),
         alt: "Crème Régénératrice Suprême jar on a marble slab with edelweiss blossom and golden linen.",
         label: "02 Edelweiss",
       },
       {
-        src: "/images/shopping_bag_drawer_aurel-3.jpg",
+        src: asset("/images/shopping_bag_drawer_aurel-3.jpg"),
         alt: "Macro view of the whipped white cream texture inside the AUREL jar.",
         label: "03 Texture",
       },
       {
-        src: "/images/order_confirmation_tracking_aurel_skincare-3.jpg",
+        src: asset("/images/order_confirmation_tracking_aurel_skincare-3.jpg"),
         alt: "Crème Régénératrice Suprême glass jar with a solid brass spatula resting beside it.",
         label: "04 Spatula",
       },
@@ -777,27 +778,27 @@ export const products: Product[] = [
     tagline: "PHA Clarifying Essence",
     description:
       "A micro-acid clarifying essence with next-generation PHA and Grasse rose hydrosol. It lifts dull surface cells and refines pore texture while humectants keep the barrier calm, supple and luminous.",
-    image: "/images/home_aurel_skincare_english-4.jpg",
+    image: asset("/images/home_aurel_skincare_english-4.jpg"),
     imageAlt:
       "AUREL Essence Florale Micro-Exfoliante tall frosted bottle on marble with a water splash and rose petals.",
     gallery: [
       {
-        src: "/images/home_aurel_skincare_english-4.jpg",
+        src: asset("/images/home_aurel_skincare_english-4.jpg"),
         alt: "Essence Florale Micro-Exfoliante bottle on marble surrounded by a crystal water splash and pale rose petals.",
         label: "01 Essence",
       },
       {
-        src: "/images/shopping_bag_drawer_aurel-2.jpg",
+        src: asset("/images/shopping_bag_drawer_aurel-2.jpg"),
         alt: "Macro of a golden botanical droplet suspended from a black glass pipette over raw crystal.",
         label: "02 Hydrosol",
       },
       {
-        src: "/images/lixir_botanique_n_04_product_detail_page_aurel-4.jpg",
+        src: asset("/images/lixir_botanique_n_04_product_detail_page_aurel-4.jpg"),
         alt: "A luminous serum droplet being pressed into a model's cheek during the application ritual.",
         label: "03 Ritual",
       },
       {
-        src: "/images/checkout_aurel_skincare-3.jpg",
+        src: asset("/images/checkout_aurel_skincare-3.jpg"),
         alt: "AUREL botanical serum flacon on oatmeal linen in soft daylight.",
         label: "04 Apothecary",
       },
@@ -978,27 +979,27 @@ export const products: Product[] = [
     tagline: "Peptide Lifting Eye Balm",
     description:
       "A peptide lifting eye balm engineered for the delicate ocular contour with a caffeine complex. It deflates puffiness, softens shadows and reinforces the fragile skin architecture around the eyes.",
-    image: "/images/home_aurel_skincare_english-5.jpg",
+    image: asset("/images/home_aurel_skincare_english-5.jpg"),
     imageAlt:
       "AUREL Baume Regard Liftant frosted glass jar with a champagne lid and gold applicator on blush linen.",
     gallery: [
       {
-        src: "/images/home_aurel_skincare_english-5.jpg",
+        src: asset("/images/home_aurel_skincare_english-5.jpg"),
         alt: "Baume Regard Liftant jar with a brushed champagne lid and a slender gold spatula on warm linen.",
         label: "01 Balm",
       },
       {
-        src: "/images/checkout_aurel_skincare-4.jpg",
+        src: asset("/images/checkout_aurel_skincare-4.jpg"),
         alt: "Open Baume Regard jar on travertine beside dried chamomile flowers.",
         label: "02 Chamomile",
       },
       {
-        src: "/images/shopping_bag_drawer_aurel-3.jpg",
+        src: asset("/images/shopping_bag_drawer_aurel-3.jpg"),
         alt: "Whipped cream texture swirled inside the AUREL eye balm jar.",
         label: "03 Texture",
       },
       {
-        src: "/images/order_confirmation_tracking_aurel_skincare-3.jpg",
+        src: asset("/images/order_confirmation_tracking_aurel_skincare-3.jpg"),
         alt: "Glass cream jar and solid brass spatula on pale linen in raking daylight.",
         label: "04 Atelier",
       },
@@ -1281,7 +1282,7 @@ export const sampleOrder: Order = {
       volume: "30 ml • Cellular Repair Concentrate",
       price: 114.75,
       listPrice: 135,
-      image: "/images/home_aurel_skincare_english-3.jpg",
+      image: asset("/images/home_aurel_skincare_english-3.jpg"),
       alt: "Élixir Botanique N°04 amber dropper bottle on ivory linen.",
       qty: 1,
       note: "Auto-Replenish 60 Days (-15%)",
@@ -1293,7 +1294,7 @@ export const sampleOrder: Order = {
       name: "Crème Régénératrice Suprême",
       volume: "50 ml • Multi-Ceramide Barrier Cream",
       price: 120,
-      image: "/images/home_aurel_skincare_english-2.jpg",
+      image: asset("/images/home_aurel_skincare_english-2.jpg"),
       alt: "Crème Régénératrice Suprême ivory jar on travertine.",
       qty: 1,
       note: "Solid brass spatula included",

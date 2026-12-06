@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
@@ -307,7 +308,7 @@ export function OrderClient() {
           <div className={styles.route}>
             <div className={styles.mapWrap}>
               <img
-                src="/images/order_confirmation_tracking_aurel_skincare-1.png"
+                src={asset("/images/order_confirmation_tracking_aurel_skincare-1.png")}
                 alt="Map of Paris showing the delivery route from Place Vendôme to Place des Vosges."
                 width={512}
                 height={512}

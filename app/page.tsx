@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import {
   formatPrice,
@@ -107,7 +108,7 @@ export default function HomePage() {
                 aria-label={`View ${flagship.name}`}
               >
                 <img
-                  src="/images/lixir_botanique_n_04_product_detail_page_aurel-1.jpg"
+                  src={asset("/images/lixir_botanique_n_04_product_detail_page_aurel-1.jpg")}
                   alt="AUREL Élixir Botanique N°04 frosted amber dropper bottle on rain-wet moss and slate, alpine ferns behind."
                   width={286}
                   height={512}
@@ -292,7 +293,7 @@ export default function HomePage() {
 
           <div className={styles.labBanner}>
             <img
-              src="/images/home_aurel_skincare_english-6.jpg"
+              src={asset("/images/home_aurel_skincare_english-6.jpg")}
               alt="AUREL formulation atelier in Paris: a scientist in a linen apron decanting botanicals at a long stone laboratory bench."
               width={512}
               height={279}

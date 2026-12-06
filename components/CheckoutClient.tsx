@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState, type FormEvent } from "react";
@@ -878,7 +879,7 @@ export function CheckoutClient() {
                 <div className={styles.giftItems}>
                   <div>
                     <img
-                      src="/images/checkout_aurel_skincare-3.jpg"
+                      src={asset("/images/checkout_aurel_skincare-3.jpg")}
                       alt="Miniature AUREL botanical serum flacon."
                       width={40}
                       height={50}
@@ -890,7 +891,7 @@ export function CheckoutClient() {
                   </div>
                   <div>
                     <img
-                      src="/images/checkout_aurel_skincare-4.jpg"
+                      src={asset("/images/checkout_aurel_skincare-4.jpg")}
                       alt="Miniature AUREL Baume Regard eye balm jar."
                       width={40}
                       height={50}

@@ -1,5 +1,6 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import {
@@ -649,7 +650,7 @@ export function ProductDetail({ product }: { product: Product }) {
 
           <div className={styles.esthetician}>
             <img
-              src="/images/lixir_botanique_n_04_product_detail_page_aurel-6.jpg"
+              src={asset("/images/lixir_botanique_n_04_product_detail_page_aurel-6.jpg")}
               alt="Sophie Laurent, head esthetician at Maison AUREL Place Vendôme, in a white atelier coat."
               width={286}
               height={512}
