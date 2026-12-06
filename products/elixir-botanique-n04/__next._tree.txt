@@ -1,0 +1,7 @@
+:HL["/aurel-skincare/_next/static/chunks/3sc_e47rcho-g.css","style"]
+:HL["/aurel-skincare/_next/static/chunks/21g1jl66lb5re.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"elixir-botanique-n04","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"products","h":64,"c":"$Q2"}]]
+0:{"b":"aYLLjD0y22_HmawE8uN8J","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

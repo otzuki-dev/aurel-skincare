@@ -1,0 +1,5 @@
+:HL["/aurel-skincare/_next/static/chunks/3sc_e47rcho-g.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"aYLLjD0y22_HmawE8uN8J","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
