@@ -2,6 +2,8 @@
 
 **Concept e-commerce for a fictional Parisian skincare house.** Next.js 16 · React 19 · TypeScript · CSS Modules.
 
+**Live:** https://otzuki-dev.github.io/aurel-skincare/
+
 > **This is a concept.** AUREL is a fictional brand: formulations, clinical data, prices and reviews are invented. The cart, checkout and order tracking are browser-side simulations — there is no backend, no payment and no public site.
 
 ![AUREL storefront](docs/preview-hero.jpg)
@@ -43,6 +45,16 @@ bun install
 bun run dev     # http://localhost:3100
 bun run build && bun run start
 ```
+
+## Deploy
+
+The site is exported as static files and served by GitHub Pages from the `gh-pages` branch under `/aurel-skincare`:
+
+```bash
+npm run deploy:pages
+```
+
+The script builds with `GITHUB_PAGES=1` (which enables `output: export` and the base path in `next.config.ts`), flattens Next's RSC prefetch payloads for static hosting, and force-pushes `out/` to `gh-pages`.
 
 ## Structure
 
