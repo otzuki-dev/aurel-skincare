@@ -54,10 +54,15 @@ export default function HomePage() {
       <section className={styles.hero} aria-labelledby="hero-title">
         <div className={`${styles.heroGrid} shell`}>
           <div className={styles.heroCopy}>
-            <span className={styles.heroBadge}>
-              <span className={styles.pulse} aria-hidden="true" />
-              {hero.eyebrow}
-            </span>
+            <div className={styles.heroBadges}>
+              <span className={styles.heroBadge}>
+                <span className={styles.pulse} aria-hidden="true" />
+                {hero.eyebrow}
+              </span>
+              <span className={styles.conceptBadge}>
+                Concept · Fictional demo data
+              </span>
+            </div>
 
             <div className={styles.heroTitleWrap}>
               <h1 className={styles.heroTitle} id="hero-title">

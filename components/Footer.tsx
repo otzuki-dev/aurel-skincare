@@ -48,6 +48,9 @@ export function Footer() {
 
         <div className={styles.bottom}>
           <div className={styles.certifications}>
+            <span className={styles.conceptBadge}>
+              Concept · Fictional demo data
+            </span>
             <span>
               <LeafIcon size={13} /> Ecocert Certified
             </span>

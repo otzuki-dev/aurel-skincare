@@ -119,6 +119,15 @@
   color: var(--ink-soft);
 }
 
+.certifications .conceptBadge {
+  border: 1px solid color-mix(in srgb, var(--sage-deep) 35%, transparent);
+  background: var(--surface);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: var(--sage-deep);
+}
+
 .certifications svg {
   color: var(--sage-deep);
 }
